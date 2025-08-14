@@ -1,16 +1,20 @@
-## Hi there 👋
-
 <!--
 **aodonnell-ca/aodonnell-ca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+
+# Hi, I’m Alex O'Donnell
+
+Embedded Systems and Firmware Engineer - I build low-level, small-footprint systems that solve real-world problems.
+
+---
+
+## Connect with Me
+
+- Blog - https://glorifiedplumbing.blog  
+- Resume - https://alex-odonnell-embedded.tech  
+- LinkedIn - https://www.linkedin.com/in/alexod  
+
+---
+
+> "Of course we can fit it in 2 K bytes."  
+> That’s my design philosophy: quality, precision, and efficiency.
